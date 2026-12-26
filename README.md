@@ -12,5 +12,5 @@ BFA in Fine Arts/Painting, Maine College of Art & Design - 2015<br>
 ### Languages & Tools
 [![Languages & Frameworks](https://skillicons.dev/icons?i=py,anaconda,powershell,r,mysql,md,html,css,bootstrap,vscode&theme=light)](https://skillicons.dev)
 
-### Streamlit Apps
-[![Streamlit Apps](/slsocial.png)](https://share.streamlit.io/user/bernadette-burks)
+### Portfolio
+[![Portfolio](/webpic.png)](https://bernadette-burks.github.io/index.html))
