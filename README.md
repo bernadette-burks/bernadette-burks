@@ -10,7 +10,4 @@ MSc in Data Science & Analytics, New England College - 2025<br>
 BFA in Fine Arts/Painting, Maine College of Art & Design - 2015<br>
 
 ### Languages & Tools
-[![Languages & Frameworks](https://skillicons.dev/icons?i=py,r,mysql,javascript,html,css,bootstrap,fastapi,anaconda,vscode,powershell,md&theme=light)](https://skillicons.dev)
-
-### Portfolio
-[![Portfolio](/logo.png)](https://bernadette-burks.github.io/index.html)
+[![Languages & Frameworks](https://skillicons.dev/icons?i=py,r,mysql,javascript,html,css,bootstrap,fastapi,anaconda,vscode,powershell,md&theme=light)](https://skillicons.dev) 
