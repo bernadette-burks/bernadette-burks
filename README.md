@@ -9,5 +9,8 @@ MSc in Artificial Intelligence, New England College - 2026<br>
 MSc in Data Science & Analytics, New England College - 2025<br>
 BFA in Fine Arts/Painting, Maine College of Art & Design - 2015<br>
 
-### Languages & Tools
-[![Languages & Frameworks](https://skillicons.dev/icons?i=py,r,mysql,javascript,html,css,bootstrap,fastapi,anaconda,vscode,powershell,md&theme=light)](https://skillicons.dev) 
+### Languages
+[![Languages](https://skillicons.dev/icons?i=py,r,mysql,javascript,html,css,powershell,md)](https://skillicons.dev) 
+
+### Frameworks & Tools
+[![Frameworks & Tools](https://skillicons.dev/icons?i=bootstrap,fastapi,opencv,anaconda,pytorch,tensorflow,sklearn,svg,vscode)](https://skillicons.dev)
